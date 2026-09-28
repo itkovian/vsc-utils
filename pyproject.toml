@@ -9,9 +9,9 @@ authors = [
 requires-python = "==3.9.*"
 dependencies = [
     "vsc-base",
-    "lockfile == 0.12.2",
-    "netifaces2 == 0.0.22",
-    "jsonpickle == 4.1.1",
+    "lockfile >= 0.12.2",
+    "netifaces >= 0.10.0",
+    "jsonpickle >= 3.0.0",
 ]
 
 [build-system]

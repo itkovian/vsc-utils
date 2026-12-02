@@ -1,5 +1,5 @@
 #
-# Copyright 2012-2025 Ghent University
+# Copyright 2012-2026 Ghent University
 #
 # This file is part of vsc-utils,
 # originally created by the HPC team of Ghent University (http://ugent.be/hpc/en),
@@ -31,6 +31,7 @@ This module provides functions to run at the beginning and end of commonly used 
 
 @author: Andy Georges
 """
+
 import os
 import sys
 
@@ -429,7 +430,7 @@ def _merge_options(options):
     """
 
     opts = deepcopy(options)
-    for (k, v) in DEFAULT_OPTIONS.items():
+    for k, v in DEFAULT_OPTIONS.items():
         if k in opts:
             v_ = v[:3] + (opts[k],) + v[4:]
             opts[k] = v_
